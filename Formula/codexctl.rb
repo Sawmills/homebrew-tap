@@ -5,22 +5,22 @@ class Codexctl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.63/codexctl_v0.1.63_Darwin_arm64.tar.gz"
-      sha256 "ce1509eab5095ea76efcaadd761cbfcc9a3a2aee556e3841d707237a4c8e7e4f"
+      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.64/codexctl_v0.1.64_Darwin_arm64.tar.gz"
+      sha256 "8f74a75b57cfae8a0c75620d2c717a2f04128d5be976454d868172485633c804"
     else
-      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.63/codexctl_v0.1.63_Darwin_x86_64.tar.gz"
-      sha256 "e93076c53d73339f8ba0971dde53a06d356d56b450a56688bc2a7b927e72413f"
+      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.64/codexctl_v0.1.64_Darwin_x86_64.tar.gz"
+      sha256 "41963371cea54c9110bc1775e31d9b3d34125b35af97f3a180bd913f9cc96a9d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.63/codexctl_v0.1.63_Linux_arm64.tar.gz"
-      sha256 "c323ac62f93288acd98b2f87f44df54c85335739f84c9424217f9b1926cc6de9"
+      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.64/codexctl_v0.1.64_Linux_arm64.tar.gz"
+      sha256 "94697bf2ba30ad4439ea6a36fd84d787d6f9d7a8b2e6790c9503013a5128fea5"
     end
     on_intel do
-      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.63/codexctl_v0.1.63_Linux_x86_64.tar.gz"
-      sha256 "85297cd9d3fa818e013aa9c191285dc470ecfbf4ddb4b5da0b7c16e372e780e5"
+      url "https://github.com/Sawmills/codexctl/releases/download/v0.1.64/codexctl_v0.1.64_Linux_x86_64.tar.gz"
+      sha256 "16016b289ac9411eac8a1a893f04e40601cc231269ee4c8a45257c71be6abd24"
     end
   end
 
