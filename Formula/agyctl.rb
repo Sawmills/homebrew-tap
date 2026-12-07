@@ -5,22 +5,22 @@ class Agyctl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.0/agyctl_v0.1.0_Darwin_arm64.tar.gz"
-      sha256 "99f549609d2e698d30a5c84c4d3aadb5708b31ba25dc8290cdd3a8625e3083d5"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Darwin_arm64.tar.gz"
+      sha256 "2f685c4dd8197e0d450c81715fc9d8db60562b394bcf22bd66ac08a467550c9c"
     else
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.0/agyctl_v0.1.0_Darwin_x86_64.tar.gz"
-      sha256 "3a8511e2e3690bd4045df6ae8213f3b747d3d52818d0876796e9ac1047b1b2f5"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Darwin_x86_64.tar.gz"
+      sha256 "fb222ffba1efd962e8a33359a068bc9c3eaaf22840b239ea6cd5f8cf0974e6f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.0/agyctl_v0.1.0_Linux_arm64.tar.gz"
-      sha256 "66975ba59dcd5b3d5c1b9f1ae59a9dc5e8319ebabde3204663fb10bf4dd89180"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Linux_arm64.tar.gz"
+      sha256 "9929dfed32931505be6ee921005094dc9071a83df68e9b894281b56c97dc7159"
     end
     on_intel do
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.0/agyctl_v0.1.0_Linux_x86_64.tar.gz"
-      sha256 "bd95acc8c3c611c9fe2ffb3cc2361424de5696567ae1f7869d400081c77ce133"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Linux_x86_64.tar.gz"
+      sha256 "5fbf6fca549379cd0051ce9db0c98554a1dde0f71066631e7e1e0d69babcd7cf"
     end
   end
 
