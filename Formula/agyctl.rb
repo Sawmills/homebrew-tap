@@ -1,26 +1,26 @@
 class Agyctl < Formula
-  desc "Manage multiple Google Antigravity accounts (CLI, App, IDE, and SDK)"
+  desc "Manage multiple Google Antigravity accounts via unmodified agy CLI"
   homepage "https://github.com/Sawmills/agyctl"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Darwin_arm64.tar.gz"
-      sha256 "2f685c4dd8197e0d450c81715fc9d8db60562b394bcf22bd66ac08a467550c9c"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.2.0/agyctl_v0.2.0_Darwin_arm64.tar.gz"
+      sha256 "66d8b3f0b3f3b866a709da88a98d7ad8e5ec1228a252d3f1361d9376b780e9b4"
     else
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Darwin_x86_64.tar.gz"
-      sha256 "fb222ffba1efd962e8a33359a068bc9c3eaaf22840b239ea6cd5f8cf0974e6f3"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.2.0/agyctl_v0.2.0_Darwin_x86_64.tar.gz"
+      sha256 "6c47aa746076c566fadb222d5ccdfc5a4ce60c90d725cdf66c861728bb034171"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Linux_arm64.tar.gz"
-      sha256 "9929dfed32931505be6ee921005094dc9071a83df68e9b894281b56c97dc7159"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.2.0/agyctl_v0.2.0_Linux_arm64.tar.gz"
+      sha256 "9c38c89a29e2f09097f624f6912281facbb80dfd4d810ccac3fbc0e0dea1d7d5"
     end
     on_intel do
-      url "https://github.com/Sawmills/agyctl/releases/download/v0.1.1/agyctl_v0.1.1_Linux_x86_64.tar.gz"
-      sha256 "5fbf6fca549379cd0051ce9db0c98554a1dde0f71066631e7e1e0d69babcd7cf"
+      url "https://github.com/Sawmills/agyctl/releases/download/v0.2.0/agyctl_v0.2.0_Linux_x86_64.tar.gz"
+      sha256 "ec7674529113ec50f7159d550f5ed3a4fdf2561f8d6662d4337903d0ccae629c"
     end
   end
 
