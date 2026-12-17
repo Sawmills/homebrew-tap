@@ -5,22 +5,22 @@ class Claudectl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.67/claudectl_v0.1.67_Darwin_arm64.tar.gz"
-      sha256 "c0fcefb85afbf47011c04a99307a9165cdae37338d734e8c2a8004fbaf65f98d"
+      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.68/claudectl_v0.1.68_Darwin_arm64.tar.gz"
+      sha256 "1557ce46ffc6367f741968a91120ae73f701a2de2351aaba2a26833fa9f1095a"
     else
-      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.67/claudectl_v0.1.67_Darwin_x86_64.tar.gz"
-      sha256 "0fa548103f16259911429cc93ac6a21f38b8c6a8452d4efe14cbd16ad61318bc"
+      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.68/claudectl_v0.1.68_Darwin_x86_64.tar.gz"
+      sha256 "8d191b008dda1ba0a9412f1569d19dc62b8f135cd25ca223b3798313c50e465c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.67/claudectl_v0.1.67_Linux_arm64.tar.gz"
-      sha256 "ed147ea13ddcfbeeeb6d5969f709e60e5965cd485266819be048795caa20f23a"
+      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.68/claudectl_v0.1.68_Linux_arm64.tar.gz"
+      sha256 "2fba2e370ea034c60c6f5d555cc4d7098a9bb37f50e9e2a7ea45c00e17756eae"
     end
     on_intel do
-      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.67/claudectl_v0.1.67_Linux_x86_64.tar.gz"
-      sha256 "56a8ca75ccdc4f903b753de0e19aee862a281d911227c696f11f56fbef57c975"
+      url "https://github.com/Sawmills/claudectl/releases/download/v0.1.68/claudectl_v0.1.68_Linux_x86_64.tar.gz"
+      sha256 "936a3b580ad9a4c91b065889e5848d42de5418bfddc95fe8cc0b5e751d5704f2"
     end
   end
 
