@@ -1,28 +1,28 @@
 class SawmillsMonitoring < Formula
   desc "CLI for Sawmills Issues, Cases, Monitors and Knowledge, built for agents"
   homepage "https://github.com/Sawmills/sawmills-cli"
-  version "0.10.1"
+  version "0.11.0"
   # Homebrew formula distributes Sawmills binaries under proprietary terms.
   # Source repository metadata in Cargo.toml remains MIT.
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.10.1/mills_mills-v0.10.1_Darwin_arm64.tar.gz"
-      sha256 "6e7f35fc233fc08b28769d559a3f371d3c0c0c603937c9c9a5c544842466627d"
+      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.11.0/mills_mills-v0.11.0_Darwin_arm64.tar.gz"
+      sha256 "df84bff3aee25c4e9f4535d5272a7dc6712e6c5443e6d5f573da2e516baa9d30"
     else
-      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.10.1/mills_mills-v0.10.1_Darwin_x86_64.tar.gz"
-      sha256 "f7afacadae0b79f444c976082eb326bd2c054c2d8be0a299d3e58b71b0b4d286"
+      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.11.0/mills_mills-v0.11.0_Darwin_x86_64.tar.gz"
+      sha256 "2cb53bd56d00e72db20154b233b31e307a91878c34a4f5e1cdd6e089065323fc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.10.1/mills_mills-v0.10.1_Linux_arm64.tar.gz"
-      sha256 "890cb0790aea2a05849a3d8a4ee2954e4138705c611a674e64bcc30b627562f6"
+      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.11.0/mills_mills-v0.11.0_Linux_arm64.tar.gz"
+      sha256 "38ae5542001fdddd2e2ae2d293d94abcb6584e2a74886cddb749814d5f2f77b2"
     else
-      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.10.1/mills_mills-v0.10.1_Linux_x86_64.tar.gz"
-      sha256 "c57248fc63abab176245759baf25d197d4f49fb606019b250acb24f2792def0e"
+      url "https://sawmills-plat-ue1-staging-public-artifacts.s3.us-east-1.amazonaws.com/releases/mills-v0.11.0/mills_mills-v0.11.0_Linux_x86_64.tar.gz"
+      sha256 "78549852d606c22eeaf80ced853751bb19839f75f9f9a18a287416a8b5c61266"
     end
   end
 
